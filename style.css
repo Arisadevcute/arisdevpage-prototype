@@ -1,0 +1,61 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: JetBrains Mono, monospace;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+/* Header */
+.nano-div-header {
+    background-color: #ffffff;
+    color: #000000;
+    font-family: JetBrains Mono, monospace;
+    display: flex;
+    padding: 10px;
+}
+
+.nano-title {
+    text-align: left;
+    flex: display;
+}
+
+.nano-buffer {
+    text-align: center;
+    flex: 1;
+}
+
+
+/* Main Content */
+main {
+    flex: 1;
+}
+
+/* Profile */
+.github-profile-avatar {
+    width: 100px;
+    height: 100px;
+    margin: 20px auto;
+}
+
+.profile {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    gap: 10px;
+}
+
+/* footer */
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: #ffffff; /* Добавим фон, чтобы текст страницы под ним не просвечивал */
+    color: #000000;
+    padding: 10px 0;
+}
