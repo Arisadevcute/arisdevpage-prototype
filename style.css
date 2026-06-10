@@ -54,8 +54,52 @@ footer {
     left: 0;
     bottom: 0;
     width: 100%;
-    text-align: center;
-    background-color: #ffffff; /* Добавим фон, чтобы текст страницы под ним не просвечивал */
-    color: #000000;
-    padding: 10px 0;
+    background-color: #000000;
+    padding: 10px; 
+    box-sizing: border-box; 
+}
+
+.nano-grid {
+    display: flex;
+    flex-direction: column;    
+    gap: 5px;                  
+}
+
+.nano-row {
+    display: flex;             
+    justify-content: flex-start; 
+}
+
+.nano-col {
+    flex: 1;                   
+    font-size: 14px;
+    font-family: monospace; 
+}
+
+.nano-col a {
+    color: #ffffff;          
+    text-decoration: none;   
+    display: inline-flex;    
+    align-items: center;     
+    white-space: nowrap;     
+}
+
+.nano-key {
+    background-color: #ffffff; 
+    color: #000000;            
+    padding: 0 4px;            
+    margin-right: 8px;         
+    font-weight: bold;
+    display: inline-block;
+}
+
+.text-reverse {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border: 1px solid #ffffff;
+    padding: 0 3px;
+}
+
+.nano-col a:hover {
+    opacity: 0.7;
 }
